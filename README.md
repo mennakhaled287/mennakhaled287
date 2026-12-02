@@ -6,7 +6,7 @@ I'm a Computer Science graduate from the International Islamic University Malays
 
 I have hands-on experience in web and mobile application development, and I'm currently strengthening my programming, problem-solving, and software engineering skills.
 
- Technical Skills
+## Technical Skills
 
 Programming Languages: Python, JavaScript, PHP, Java, C++
 
@@ -16,7 +16,7 @@ Backend & Database: PHP, SQL
 
 Other: WordPress, OOP, Data Structures & Algorithms
 
- Experience
+## Experience
 
 Mobile Application Developer Intern – AQwise
 
@@ -26,7 +26,7 @@ Developed a PHP program for radar data communication.
 
 Worked on web development using HTML, CSS, JavaScript, and WordPress.
 
-Featured Projects
+## Featured Projects
 
 LeviosaScholar – Scholarship Application Website
 
@@ -36,13 +36,13 @@ Developed interactive forms and website components.
 
 Used HTML, CSS, and JavaScript.
 
- Education
+## Education
 
 B.Sc. in Computer Science
 International Islamic University Malaysia (IIUM)
 2019 – 2023
 
- Currently Learning
+## Currently Learning
 
 Python
 
@@ -52,7 +52,9 @@ Problem Solving
 
 Frontend Development
 
- Connect with Me
+Database
+
+## Connect with Me
 
 Email: mennakhaled28700@gmail.com
 
