@@ -1,16 +1,59 @@
-## Hi there 👋
+Hi, I'm Mennatallah Khaled 
 
-<!--
-**mennakhaled287/mennakhaled287** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer | Computer Science Graduate
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate from the International Islamic University Malaysia (IIUM), interested in software development and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have hands-on experience in web and mobile application development, and I'm currently strengthening my programming, problem-solving, and software engineering skills.
+
+ Technical Skills
+
+Programming Languages: Python, JavaScript, PHP, Java, C++
+
+Frontend: HTML5, CSS3, Bootstrap
+
+Backend & Database: PHP, SQL
+
+Other: WordPress, OOP, Data Structures & Algorithms
+
+ Experience
+
+Mobile Application Developer Intern – AQwise
+
+Contributed to a Quran Tajweed mobile application.
+
+Developed a PHP program for radar data communication.
+
+Worked on web development using HTML, CSS, JavaScript, and WordPress.
+
+Featured Projects
+
+LeviosaScholar – Scholarship Application Website
+
+Collaborated with a team of three students.
+
+Developed interactive forms and website components.
+
+Used HTML, CSS, and JavaScript.
+
+ Education
+
+B.Sc. in Computer Science
+International Islamic University Malaysia (IIUM)
+2019 – 2023
+
+ Currently Learning
+
+Python
+
+Data Structures & Algorithms
+
+Problem Solving
+
+Frontend Development
+
+ Connect with Me
+
+Email: mennakhaled28700@gmail.com
+
+GitHub: https://github.com/mennakhaled287
